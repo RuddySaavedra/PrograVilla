@@ -1,0 +1,21 @@
+Dirigido: No
+Ponderado: Si
+Vertices:
+Refugio Inicial|false
+Farmacia|false
+Supermercado|false
+Hospital|false
+Zona Norte|false
+Zona Sur|false
+Calle Bloqueada|true
+Estacion Policia|false
+Aristas:
+Refugio Inicial|Farmacia|2
+Refugio Inicial|Supermercado|5
+Farmacia|Hospital|2
+Supermercado|Hospital|1
+Zona Norte|Farmacia|3
+Zona Norte|Calle Bloqueada|1
+Calle Bloqueada|Zona Sur|1
+Hospital|Zona Sur|4
+Hospital|Estacion Policia|3
